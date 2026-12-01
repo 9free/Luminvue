@@ -43,7 +43,8 @@ section{padding:clamp(80px,11vw,140px) 0}
 .nav.scrolled{background:rgba(10,16,32,.82);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-color:var(--line-dark)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
 .logo{display:flex;align-items:center;gap:11px;color:#fff;font-weight:600;font-size:19px;letter-spacing:.01em}
-.logo svg{width:30px;height:30px}
+.logo svg,.logo img{width:30px;height:30px}
+.logo img{border-radius:7px;display:block}
 .logo small{font-family:var(--mono);font-weight:400;font-size:11px;letter-spacing:.16em;color:var(--on-dark-muted);text-transform:uppercase;margin-left:2px}
 .nav-links{display:flex;align-items:center;gap:30px;font-size:15px;color:var(--on-dark-muted)}
 .nav-links a:not(.btn):hover{color:#fff}
